@@ -36,10 +36,14 @@ Let (MIQCP<sub>e</sub>) be an instance with 2 integer, 2 real variables and one 
 The associated file format is the following:
 <br/>
 <b>
-<h4 class = "police_diff">  
+<h4 class = "police_diff"> 
+<blockquote>  
 4 2 0 0 1 0<br/>
 u<br/>
 10 10 10 10<br/>
+l<br/>
+0 0 0 0<br/>
+Q<br/>
 Q<br/>
 16<br/>
 0 0 -7<br/>
@@ -79,9 +83,10 @@ Dq<br/>
 eq<br/>
 1<br/>
 0 95<br/>   
-</b>
-</h4>
 
+<blockquote> 
+</h4>
+</b>
 </div>
 
 
