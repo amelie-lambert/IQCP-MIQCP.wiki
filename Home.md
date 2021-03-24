@@ -13,60 +13,50 @@
 </div>
 
 
-  <p>
-  </p><hr width="100%">
-
-<div>
-    <p><a name="Description"></a> <em>Problem description</em></p>
-  <p> This library contains instances of quadratically constrained Mixed Integer Quadratic Programs (MIQCP_m) that can be formulated as follows:
-
-<table>
-                <tr> <td>  </td><td>  </td><td> Min </td> <td> f(x) = x<sup>t</sup> Q<sub>0 </sub> x +
-		c<sup>t</sup> x</td> </tr>
-                <tr> <td> (MIQCP<sub>m</sub>) </td> <td>  </td><td>s.t. </td> <td>
-		        <table>
-                        <tr> <td> x<sup>t</sup> Q<sub>r </sub> x +	c <sub>r </sub><sup>t</sup> x = bq<sub>r</sub>   </td> <td>  </td> <td>  <i> r=1, ..., mq : mq quadratic equalities </i></td> </tr>
-                       
-			<tr> <td> x<sup>t</sup> Q<sub>r </sub> x +	c <sub>r </sub><sup>t</sup> x &le; bq<sub>r</sub>   </td> <td>  </td> <td>  <i> r=mq+1, ..., (mq+pq) : pq quadratic inequalities </i></td> </tr>
-                       
-                        <tr> <td> 0 &le; &ell; &le; x &le; u </td> <td> </td> <td> <i> n positive and lower and upper bounded variables </i> </td> </tr>
-                        <tr> <td> x<sub>i</sub> &isin; N </td> <td></td> <td>
-			<i> i=1,..,nb_int 
-			integer variables </i></td> </tr>
-			<tr> <td> x<sub>i</sub> &isin; R </td> <td></td> <td>
-			<i> i=nb_int,...,n
-			real variables </i></td> </tr>
-	
-		</table> </td>		                    
-		</tr>
-        
-            </table>
-
-<p > Where Q<sub>r</sub> &isin; S<sub>n</sub>, c<sub>r</sub> &isin; R<sup>n</sup>, bq &isin; R<sup>mq+pq</sup>, &ell; &isin; R<sup>n</sup>, and u &isin; R<sup>n</sup>. In these instances, for all r= 0, ..., mq+pq, the submatrix of pure real quadratic
-terms of each matrix Q<sub>r</sub> defined by (q<sub>(rij) &isin; {nb_int..n}x{nb_int..n}</sub> is positive semidefinite.</p>
-</div>
-<br/>
-<br/>
-
-</p>
-
- <p>
-  </p><hr width="100%">
-
-<div align="left">
+ <div >
     <p><br>
-      <b><a name="Format"></a></b> <em>Files format</em><b> &nbsp; </b></p>
+      <a name="Description"></a> <b>Problem description </b> &nbsp; </p>
     
   </div>
 
-    <p> Each <b>.dat</b> file contains one instance, in the format of solver SMIQCP: <br/>
-    <br/>
+
+  <p> This library contains instances of quadratically constrained Mixed Integer Quadratic Programs (MIQCP_m) that can be formulated as follows:
+<div>
+<table>
+           <tr> <td>  </td><td>  </td><td> Min </td> <td> f(x) = x<sup>t</sup> Q<sub>0 </sub> x + c<sup>t</sup> x</td> </tr>
+                <tr> 
+                 <td> (MIQCP<sub>m</sub>) </td> <td>  </td><td>s.t. </td> <td> 
+		        <table>
+                        <tr> <td> x<sup>t</sup> Q<sub>r </sub> x +c <sub>r </sub><sup>t</sup> x = bq<sub>r</sub> </td> <td>  </td> <td>  <i> r=1, ..., mq : mq quadratic equalities </i></td> </tr>
+                       	<tr> <td> x<sup>t</sup> Q<sub>r </sub> x +c <sub>r </sub><sup>t</sup> x &le; bq<sub>r</sub> </td> <td>  </td> <td> <i> r=mq+1, ..., (mq+pq) : pq quadratic inequalities </i></td> </tr>
+                       <tr> <td> 0 &le; l &le; x &le; u </td> <td> </td> <td> <i> n positive and lower and upper bounded variables </i> </td> </tr>
+                        <tr> <td> x<sub>i</sub> &isin; N </td> <td></td> <td> <i> i=1,..,nb_int integer variables </i></td> </tr>
+			<tr> <td> x<sub>i</sub> &isin; R </td> <td></td> <td> <i> i=nb_int,...,n real variables </i></td> </tr>
+			</table> 
+                </td>		                    
+	      </tr>
+</table>
+</div>
+<p > Where Q<sub>r</sub> &isin; S<sub>n</sub>, c<sub>r</sub> &isin; R<sup>n</sup>, bq &isin; R<sup>mq+pq</sup>, l &isin; R<sup>n</sup>, and u &isin; R<sup>n</sup>. In these instances, for all r= 0, ..., mq+pq, the submatrix of pure real quadratic
+terms of each matrix Q<sub>r</sub> defined by (q<sub>(rij) &isin; {nb_int..n}x{nb_int..n}</sub> is positive semidefinite.</p>
+</div>
+
+
+<hr width="100%">
+
+<div >
+    <p><br>
+     <a name="Format"></a> <b>Files format</b> &nbsp; </p>
+    
+  </div>
+
+  <div >  <p> Each <b>.dat</b> file contains one instance, in the format of solver SMIQCP: <br/> <br/> </p> </div>
 <b>           
 n nb_int 0 0 mq pq<br/>
 u<br/>
 u<sub>1</sub>, u<sub>2</sub>... u<sub>n</sub><br/>
-&ell;<br/>
-&ell;<sub>1</sub>, &ell;<sub>2</sub>... &ell<sub>n</sub><br/>
+l<br/>
+l<sub>1</sub>, l<sub>2</sub>... l<sub>n</sub><br/>
 Q<br/>
 nnzQ<sub>0</sub><br/>
 i j q<sub>0ij</sub><br/>
