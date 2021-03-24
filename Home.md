@@ -15,9 +15,11 @@
 
   <p>
   </p><hr width="100%">
+
+<div>
     <p><a name="Description"></a> <em>Problem description</em></p>
   <p> This library contains instances of quadratically constrained Mixed Integer Quadratic Programs (MIQCP_m) that can be formulated as follows:
-<div>
+
 <table>
                 <tr> <td>  </td><td>  </td><td> Min </td> <td> f(x) = x<sup>t</sup> Q<sub>0 </sub> x +
 		c<sup>t</sup> x</td> </tr>
