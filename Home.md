@@ -25,8 +25,7 @@
 		c<sup>t</sup> x</td> </tr>
                 <tr> <td> (MIQCP<sub>m</sub>) </td> <td>  </td><td>s.t. </td> <td>
 		        <table>
-                        <tr> <td> x<sup>t</sup> Q<sub>r </sub> x +	c <sub>r </sub><sup>t</sup> x = bq<sub>r</sub>   </td> <td>  </td> <td>  <i> r=1, ..., mq : mq quadratic equalities
-			equalities </i></td> </tr>
+                        <tr> <td> x<sup>t</sup> Q<sub>r </sub> x +	c <sub>r </sub><sup>t</sup> x = bq<sub>r</sub>   </td> <td>  </td> <td>  <i> r=1, ..., mq : mq quadratic equalities </i></td> </tr>
                        
 			<tr> <td> x<sup>t</sup> Q<sub>r </sub> x +	c <sub>r </sub><sup>t</sup> x &le; bq<sub>r</sub>   </td> <td>  </td> <td>  <i> r=mq+1, ..., (mq+pq) : pq quadratic inequalities </i></td> </tr>
                        
