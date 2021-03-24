@@ -17,7 +17,7 @@
   </p><hr width="100%">
     <p><a name="Description"></a> <em>Problem description</em></p>
   <p> This library contains instances of quadratically constrained Mixed Integer Quadratic Programs (MIQCP_m) that can be formulated as follows:
-
+<div>
 <table>
                 <tr> <td>  </td><td>  </td><td> Min </td> <td> f(x) = x<sup>t</sup> Q<sub>0 </sub> x +
 		c<sup>t</sup> x</td> </tr>
@@ -43,7 +43,7 @@
 
 <p > Where Q<sub>r</sub> &isin; S<sub>n</sub>, c<sub>r</sub> &isin; R<sup>n</sup>, bq &isin; R<sup>mq+pq</sup>, &ell; &isin; R<sup>n</sup>, and u &isin; R<sup>n</sup>. In these instances, for all r= 0, ..., mq+pq, the submatrix of pure real quadratic
 terms of each matrix Q<sub>r</sub> defined by (q<sub>(rij) &isin; {nb_int..n}x{nb_int..n}</sub> is positive semidefinite.</p>
-
+</div>
 <br/>
 <br/>
 
