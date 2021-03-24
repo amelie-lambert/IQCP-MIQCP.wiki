@@ -5,8 +5,7 @@
 <blockquote> 
     <hr width="100%">
  <div >
-      <p><a href="#Description"> Problem 
-        Description</a> </p>
+      <p><a href="#Description"> Problem Description</a> </p>
       <p><a href="#Format">Files format</a> </p> 
   <p><a href="#iqcp_miqcp">The instances files</a> </p>
   <p><a href="#References">A few references where these instances are used</a> </p>
@@ -106,17 +105,7 @@ where <b> nnzM </b> is the number of non zero elements of matrix/vector <b>M</b>
 <li> <ul> <a  href="solutions_MIQCP_1.html"> class MIQCP<sub>1</sub> </a> &nbsp; </b> </p> </ul> </li>
   <hr>
 
-<div align="left">
-     <p><br>
-      <b><a name="iqcp_miqcp"></a></b> <a href="IQCP_MIQCP/index.php">The
-      IQCP-MIQCP instance files </a><b> &nbsp; </b></p>
-      <p>
-   <p>
-      <b> </b> <a href="convex_instance.dat">A convex instance </a><b> &nbsp; </b></p>
-      <p><br>
-  
- </div>
-<hr>
+
 
   <p><a name="References"></a>References</p>
 
@@ -129,9 +118,5 @@ where <b> nnzM </b> is the number of non zero elements of matrix/vector <b>M</b>
 Integer Quadratically Constrained Problems</i>, ISMP (21th International Symposium
 of Mathematical programming), Berlin, Germany, august 19-24, 2012.  </p>
 <p> <p>[4] A. Billionnet, S. Elloumi and A. Lambert. <i> A solution method for quadratically constrained integer problems.</i> Optimization 2011, Lisbon, july, 2011. </p>
-  <hr>
-  <p><i>Back to <a href="index.html" target="_blank"> Main page </a></i></p>
-  <p><i>Back to <a href="../smiqp/index.html" target="_blank"> SMIQP
-  </a></i></p>
-  <p><i>Back to <a href="http://cedric.cnam.fr/oc/" target="_blank"> Equipe OC </a></i></p>
-<p><i>Back to <a href="http://cedric.cnam.fr" target="_blank"> CEDRIC </a></i></p>  
+ 
+ 
