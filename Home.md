@@ -7,7 +7,7 @@
  <div >
       <p><a href="#Description"> Problem Description</a> </p>
       <p><a href="#Format">Files format</a> </p> 
-  <p><a href="#iqcp_miqcp">The instances files</a> </p>
+  <p><a href="#solution"> Solutions of the instances</a> </p>
   <p><a href="#References">A few references where these instances are used</a> </p>
  
 </div>
@@ -45,12 +45,13 @@ terms of each matrix Q<sub>r</sub> defined by (q<sub>(rij) &isin; {nb_int..n}x{n
 <hr width="100%">
 
 <div >
-    <p><br>
+    <p>
      <a name="Format"></a> <b>Files format</b> &nbsp; </p>
     
   </div>
 
-  <div >  <p> Each <b>.dat</b> file contains one instance, in the format of solver SMIQCP: <br/> <br/> </p> </div>
+  <div >  <p> Each <b>.dat</b> file contains one instance, in the format of solver SMIQCP: <br/></p> </div>
+<blockquote> 
 <b>           
 n nb_int 0 0 mq pq<br/>
 u<br/>
@@ -78,6 +79,7 @@ eq<br/>
 nnze<sub>r</sub> r=1..pq<br/>
 r i e<sub>ri</sub><br/>
 </b>
+</blockquote> 
 </h4>
 
 where <b> nnzM </b> is the number of non zero elements of matrix/vector <b>M</b>.   
@@ -86,19 +88,20 @@ where <b> nnzM </b> is the number of non zero elements of matrix/vector <b>M</b>
 <p> An example is available  <a
   href="example_iqcp_miqcp.html"> here </a> &nbsp; </b> </p>
   
+<hr width="100%">
+      <p><a name="solution"></a> <b>Solutions of the instances </b></p>
 
-     
    <p>The optimal solution values are reported here :
 
  <li> <ul> <a  href="solutions_IQCP_1.html"> class IQCP<sub>1</sub> </a> &nbsp; </b> </p> </ul> </li>
 <li> <ul> <a  href="solutions_IQCP_5.html"> class IQCP<sub>5</sub> </a> &nbsp; </b> </p> </ul> </li>
 <li> <ul> <a  href="solutions_IQCP_0.html"> class IQCP<sub>0</sub> </a> &nbsp; </b> </p> </ul> </li> 
 <li> <ul> <a  href="solutions_MIQCP_1.html"> class MIQCP<sub>1</sub> </a> &nbsp; </b> </p> </ul> </li>
-  <hr>
+ 
 
 
-
-  <p><a name="References"></a>References</p>
+<hr width="100%">
+  <p><a name="References"></a> <b>A few references where these instances are used </b></p>
 
 <p> [1] S. Elloumi and A. Lambert. <i> Global solution of non-convex quadratic=ally constrained quadratic programs </i> Optimization Methods and Software 34 (1): 98-114, (2019) <a href="https://doi.org/10.1080/10556788.2017.1350675" > DOI: 10.1080/10556788.2017.1350675 </A>
   </p>
